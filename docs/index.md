@@ -137,3 +137,11 @@ Riemann 猜想（现在应该说是定理了，但我还是习惯这么叫了）
 但目前的情况是**证明过剩，理解稀缺。** 证明可以生产“说”，但“所说”要在人的关系里重新长出来。这份笔记不是答案，是一个开始。（正如开始的那个玩笑，如果是一个从未来穿越回来的科学家呢？）
 
 **作者说明**：本文是方法论随笔，不是数学论文；“双射锁”“序型/数型”是小说《裂隙幽灵笔记》里的说法，不是已证明的定理。欢迎转载、批评、改进；如果使用“消化台账”，注明出处即可。
+
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
